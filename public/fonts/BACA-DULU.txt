@@ -1,0 +1,20 @@
+Folder ini butuh 1 file font agar teks Mandarin di PDF export bisa tampil.
+
+LANGKAH:
+1. Download font gratis "Noto Sans SC" (Regular) dari Google Fonts:
+   https://fonts.google.com/noto/specimen/Noto+Sans+SC
+   (klik "Download family", lalu cari file NotoSansSC-Regular.ttf di dalam zip-nya)
+
+2. Simpan file tersebut persis dengan nama:
+   NotoSansSC-Regular.ttf
+
+3. Taruh di folder ini (public/fonts/NotoSansSC-Regular.ttf)
+
+4. Commit & push ke GitHub, lalu Vercel akan otomatis re-deploy.
+
+Kenapa perlu ini?
+pdf-lib (library pembuat PDF yang dipakai project ini) hanya punya font
+bawaan untuk huruf Latin, tidak mendukung karakter Mandarin. Tanpa font ini,
+export PDF tetap jalan tapi bagian Mandarin tidak akan muncul (ada peringatan
+otomatis di PDF-nya). Export Excel TIDAK butuh langkah ini - karakter
+Mandarin di Excel selalu tampil normal.
